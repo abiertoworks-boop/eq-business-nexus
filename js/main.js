@@ -375,6 +375,7 @@
     mm.add('(min-width: 901px)', function () {
       var pin = document.querySelector('.why-pin');
       var track = document.querySelector('.why-track');
+      if (!pin || !track) return;          // 「なぜNo.2か」の4枚を外したページでは何もしない
       pin.classList.add('is-pinned');
       var dist = function () { return Math.max(0, track.scrollWidth - window.innerWidth); };
       var tween = gsap.fromTo(track, { x: 0 }, { x: function () { return -dist(); }, ease: 'none',
