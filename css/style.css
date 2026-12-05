@@ -31,6 +31,9 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-padding-top: var(--header-h); }
 html { overflow-anchor: none; overflow-x: clip; }   /* scroll-behavior: smooth は ScrollTrigger のピン留めと衝突して位置が飛ぶので使わない */
+/* 古い iPhone（clip に対応しない Safari）でも左右に動かないように。端で横に引っ張られる動きも止める */
+@supports not (overflow: clip) { html, body { overflow-x: hidden; } }
+html { overscroll-behavior-x: none; }
 body {
   margin: 0;
   background: var(--night);
