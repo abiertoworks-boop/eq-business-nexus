@@ -280,6 +280,7 @@ body.theme-light .site-header.is-solid .logo span { color: var(--accent); }
 .related { padding: 120px 0; background: var(--paper); }
 .related h2 { margin-bottom: 32px; }
 .related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.related-grid.is-single { grid-template-columns: minmax(0, 560px); }
 .related-card { display: flex; flex-direction: column; gap: 10px; padding: 40px 44px; background: var(--white); text-decoration: none; transition: transform .6s var(--ease), box-shadow .6s var(--ease); }
 .related-card:hover { transform: translateY(-6px); box-shadow: 0 24px 60px rgba(18,20,24,.1); }
 .related-en { font-family: var(--font-en); font-size: 26px; font-weight: 800; letter-spacing: -.01em; color: var(--accent); }
